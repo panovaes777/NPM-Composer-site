@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "html-validate": "^11.29.0",
+    "sass": "^1.77.8",
+    "sharp": "^0.35.6",
+    "susy": "^3.0.8",
+    "terser": "^5.51.4"
+  },
+  "name": "pkg-guide",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass --style=compressed --no-source-map scss/style.scss css/style.css && terser js/script.js -c -m -o js/script.min.js",
+    "validate": "html-validate index.html \"pages/*.html\""
+  }
+}
